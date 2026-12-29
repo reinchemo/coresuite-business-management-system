@@ -36,3 +36,8 @@ In the repository, open **Settings â†’ Pages** and set **Build and deployment â†
 ## Important
 
 This is the first implementation foundation, not yet a complete payroll/equity/employee/investor portal product. Additional workflows, detailed permission rules, audit history, notifications, testing, and production hardening remain to be implemented before using it for real business records. Start with test accounts and synthetic data.
+
+
+## Expanded management foundation (December 2026)
+
+The isolated CoreSuite database now includes company-scoped records for HR, attendance, leave, payroll, finance controls, reconciliation, equity, short-term funding, projects, tasks, assets, inventory, communications, portal account links, and audit history. The public demo remains read-only and uses fictional sample data.
